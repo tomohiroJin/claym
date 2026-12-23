@@ -179,7 +179,7 @@ ENV LANG=en_US.UTF-8 \
 # ----------------------------------------------------------------------------
 # Node.js のインストール
 #
-# NodeSource から Node.js 22 を導入します。
+# NodeSource から Node.js 26（LTS）を導入します。
 # このバージョンは Codex CLI と各 MCP サーバの要件を満たします。
 # インストール後、警告回避のため npm を最新版へ更新します。
 #
@@ -188,7 +188,7 @@ ENV LANG=en_US.UTF-8 \
 # パッケージは --allow-scripts で明示的に許可しないと壊れた状態で入るため、
 # 下の npm install -g では対象を列挙しています。
 
-RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
+RUN curl -fsSL https://deb.nodesource.com/setup_26.x | bash - \
     && apt-get update \
     && apt-get install -y --no-install-recommends nodejs \
     && npm install -g npm@latest \
@@ -220,6 +220,8 @@ RUN npm install -g \
     tldr \
     # v0.3.0: ダイアグラム生成（Playwright の Chromium を再利用）
     @mermaid-js/mermaid-cli \
+    # Node 25 以降に同梱されなくなった corepack（pnpm を使うプロジェクト向け）
+    corepack@latest \
     # v0.3.0: 段階的思考プロセスMCP（事前インストールで初回起動を高速化）
     @modelcontextprotocol/server-sequential-thinking
 

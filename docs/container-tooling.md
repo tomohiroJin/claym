@@ -6,7 +6,7 @@ Claym 開発コンテナには、AI エージェント運用を支えるラン�
 
 | 名前 | 概要 | 代表的なコマンド例 |
 | --- | --- | --- |
-| Node.js 22 | AI CLI や MCP サーバーで利用する JavaScript ランタイム | `node --version` |
+| Node.js 26 | AI CLI や MCP サーバーで利用する JavaScript ランタイム | `node --version` |
 | npm (最新) | Node.js パッケージマネージャー | `npm install <package>` |
 | Python 3 系 | データ処理・MCP サーバーに利用する Python ランタイム | `python3 --version` |
 | uv | Python 仮想環境と依存管理を高速化するツール | `uv help` |
