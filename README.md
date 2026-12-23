@@ -24,7 +24,7 @@ Claym プロジェクトでは、AI エージェント（Claude Code / Codex CLI
 
 ### 2.1 システムと言語環境
 
-- Node.js 22 系（npm は最新化済み）
+- Node.js 26 系（npm は最新化済み）
 - Python 3 系（pip / venv / dev ヘッダ）
 - uv（Python プロジェクトの高速ランタイム）
 - Git / Git LFS / curl / wget / jq など基本ツール

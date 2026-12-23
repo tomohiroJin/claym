@@ -179,7 +179,7 @@ ENV LANG=en_US.UTF-8 \
 # ----------------------------------------------------------------------------
 # Node.js のインストール
 #
-# NodeSource から Node.js 22 を導入します。
+# NodeSource から Node.js 26（LTS）を導入します。
 # このバージョンは Codex CLI と各 MCP サーバの要件を満たします。
 # インストール後、警告回避のため npm を最新版へ更新します。
 #
@@ -188,7 +188,7 @@ ENV LANG=en_US.UTF-8 \
 # パッケージは --allow-scripts で明示的に許可しないと壊れた状態で入るため、
 # 下の npm install -g では対象を列挙しています。
 
-RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
+RUN curl -fsSL https://deb.nodesource.com/setup_26.x | bash - \
     && apt-get update \
     && apt-get install -y --no-install-recommends nodejs \
     && npm install -g npm@latest \
