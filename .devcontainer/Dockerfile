@@ -220,6 +220,8 @@ RUN npm install -g \
     tldr \
     # v0.3.0: ダイアグラム生成（Playwright の Chromium を再利用）
     @mermaid-js/mermaid-cli \
+    # Node 25 以降に同梱されなくなった corepack（pnpm を使うプロジェクト向け）
+    corepack@latest \
     # v0.3.0: 段階的思考プロセスMCP（事前インストールで初回起動を高速化）
     @modelcontextprotocol/server-sequential-thinking
 
